@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Invitation Creator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form name="event" class="container">
+      <h1>Create an Event Invite</h1>
+      <label for="name">Event Name</label>
+      <input type="text" name="name" id="name" placeholder="Meetup" />
+      <br />
+      <label for="date">Event Date</label>
+      <input type="date" name="date" id="date" />
+      <br />
+      <label for="startTime">Start Time</label>
+      <input type="time" name="startTime" id="startTime" />
+      <br />
+      <label for="endTime">End Time</label>
+      <input type="time" name="endTime" id="endTime" />
+      <br />
+      <label for="description">Event Description</label>
+      <textarea
+        name="description"
+        id="description"
+        cols="30"
+        rows="2"
+        placeholder="Brief description of the event"
+      ></textarea>
+      <br />
+      <label for="location">Location</label>
+      <input
+        type="text"
+        name="location"
+        id="location"
+        placeholder="Location of the event"
+      />
+      <br />
+      <button type="submit" id="submit">Submit</button>
+    </form>
+
+    <div class="dialog-with-backdrop hidden">
+      <div class="dialog-content">
+        <button>❌</button>
+        <p>Please fill in all the fields.</p>
+      </div>
+    </div>
+
+    <section class="invitation-letter hidden">
+        <header>
+            <h1>YOU ARE INVITED</h1>
+            <p>TO JOIN THE</p>
+            <h2 class="name">TITLE HERE</h2>
+        </header>
+        <main>
+            <p class="date">Saturday, December 9, 2024</p>
+            <p class="time"><span class="from">10:00 AM</span> - <span class="to">4:00 PM</span></p>
+            <p class="location">Kochi, Kerala</p>
+            <p class="description">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid ut assumenda rem sint corporis. Fugiat perferendis tenetur doloremque nam recusandae, corporis quidem similique eum optio reprehenderit numquam et consequatur quaerat molestiae rem ex consequuntur praesentium ratione magnam minus eligendi. Non atque nostrum iusto, eaque ullam laudantium unde dolor sit corporis!</p>
+        </main>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
